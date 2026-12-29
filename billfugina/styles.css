@@ -117,7 +117,7 @@ h3 { margin: 0 0 10px; font-size: 21px; line-height: 1.25; }
 .num { display: block; font-family: var(--serif); font-size: 15px; color: var(--accent); margin-bottom: 6px; letter-spacing: .05em; }
 
 /* Projects */
-.projects { display: grid; gap: 24px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.projects { display: grid; gap: 24px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .project {
   background: var(--surface); border: 1px solid var(--border); border-radius: 22px; overflow: hidden;
   display: flex; flex-direction: column;
@@ -127,6 +127,7 @@ h3 { margin: 0 0 10px; font-size: 21px; line-height: 1.25; }
 .project-art { height: 128px; display: grid; place-items: center; font-size: 52px; }
 .bee .project-art { background: linear-gradient(135deg, #ffd66b, #f5a524 60%, #e07a1f); }
 .shepherd .project-art { background: linear-gradient(135deg, var(--lavender), var(--plum-500) 65%, var(--plum-700)); }
+.retriever .project-art { background: linear-gradient(135deg, #a8e6d8, #3fae9c 60%, #1f7a72); }
 .project-body { padding: 24px 26px 26px; display: flex; flex-direction: column; flex: 1; }
 .project-body > p { margin: 0 0 16px; color: var(--muted); }
 .stack { list-style: none; padding: 0; margin: 0 0 20px; display: flex; flex-wrap: wrap; gap: 8px; }

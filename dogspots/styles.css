@@ -90,6 +90,7 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 22px; margin: 0 0
 }
 .bee .icon { background: linear-gradient(135deg, #ffe08a, var(--gold)); }
 .shepherd .icon { background: linear-gradient(135deg, #f3d9ff, #c9a2e6); }
+.retriever .icon { background: linear-gradient(135deg, #d2f2ea, #79cbbb); }
 .tag { font-family: var(--body); font-size: 13px; font-weight: 600; background: var(--tag); color: var(--tag-text); padding: 2px 10px; border-radius: 999px; }
 .go { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; text-decoration: none; }
 .go:hover { text-decoration: underline; }
